@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/raw/*
+data/processed/*
+data/features/*
+
+# Logs
+logs/*
+
+# Generated outputs
+outputs/*
+
+# OS files
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
