@@ -6,7 +6,7 @@ symbol = "RELIANCE.NS"
 
 # Download historical data
 stock = yf.Ticker(symbol)
-data = stock.history(period="1mo", interval="1d")
+data = stock.history(period="5y", interval="1d")
 
 # Check whether data exists
 if data.empty:
